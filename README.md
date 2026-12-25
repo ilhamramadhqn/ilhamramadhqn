@@ -1,3 +1,5 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312e81,50:7c3aed,100:22d3ee&amp;height=120&amp;section=header" alt="" />
+
 <div align="center">
 
   # Hi, I'm Ilham Ramadhan 👋
@@ -18,6 +20,8 @@
 
   ### Tech stack
 
+  ![PHP, Laravel, JavaScript, TypeScript, Vue, Node.js, Express, MySQL, PostgreSQL, Git, Docker and Tailwind CSS](https://skillicons.dev/icons?i=php,laravel,js,ts,vue,nodejs,express,mysql,postgres,git,docker,tailwind&perline=12)
+
   | Area | Tools |
   | --- | --- |
   | Languages & UI | PHP, JavaScript, TypeScript, HTML, CSS, Tailwind CSS |
@@ -34,3 +38,5 @@
   **Shipping Management** — An operations platform for vessels, clients, projects, and estimates.
 
   [Explore the case studies →](https://ilhamramadhqn.site/portfolio)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312e81,50:7c3aed,100:22d3ee&amp;height=90&amp;section=footer" alt="" />
